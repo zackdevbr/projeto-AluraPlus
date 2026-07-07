@@ -152,3 +152,35 @@ body{
     width: 496px;
     height: 339px;
 }
+
+.final{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.final__titulo{
+    width: 985px;
+    padding: 40px;
+    font-size: 48px;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    justify-self: center;
+}
+
+.final__itens{
+    display: flex;
+    flex-direction: row;
+    gap: 69px;
+}
+.icones{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    font-size: 30px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
