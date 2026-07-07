@@ -113,3 +113,42 @@ body{
     width:498px;
     height: 560px;
 }
+
+.terciario{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+.terciario__itens{
+    width: 588px;
+    height: 144px;
+}
+
+.terciario__descricao{
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: var(--cinza-secundario);
+    padding: 16px;
+}
+
+.botao__terciario{
+    position: absolute;
+    margin: 16px;
+    padding: 16px;
+    width: 162px;
+    background-color: var(--botao-azul);
+    color: var(--branco-principal);
+    border-radius: 8px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.imgPlataformaIdiomas{
+    width: 496px;
+    height: 339px;
+}
