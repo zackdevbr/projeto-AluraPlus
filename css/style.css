@@ -99,6 +99,8 @@ body{
     align-items: center;
     justify-content: center;
     gap: 69px;
+    margin:150px;
+    margin-top: 0px;
 }
 .secundario__itens{
     width: 588px;
@@ -126,6 +128,7 @@ body{
     align-items: center;
     justify-content: center;
     gap: 70px;
+    margin:150px;
 }
 .terciario__itens{
     width: 588px;
@@ -168,6 +171,7 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin: 150px;
 }
 
 .final__titulo{
@@ -200,8 +204,7 @@ footer{
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    margin: 100px;
-    margin-top: 0px;
+    margin: 50px;
 }
 
 .footer__imgLogo{
@@ -215,6 +218,8 @@ footer{
 }
 .footer__links a{
     padding: 16px;
+    text-decoration: none;
+    color:var(--branco-principal);
 }
 
 .footer__descricao{
