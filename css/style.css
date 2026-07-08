@@ -64,6 +64,9 @@ body{
     text-align: center;
     text-decoration: none;
 }
+.botao__principal:hover{
+    background-color: #041c58;
+}
 
 .botao__secundario{
     padding: 16px;
@@ -77,6 +80,10 @@ body{
     font-size: 16px;
     text-align: center;
     text-decoration: none;
+}
+.botao__secundario:hover{
+    background-color: #a91c1c;
+    border: 0px;
 }
 
 .descricao__botao{
@@ -146,6 +153,9 @@ body{
     font-size: 16px;
     text-align: center;
     text-decoration: none;
+}
+.botao__terciario:hover{
+    background-color: #041c58;
 }
 
 .imgPlataformaIdiomas{
